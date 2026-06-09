@@ -1,0 +1,2 @@
+# canaan
+Joshuwa canaan expedition
